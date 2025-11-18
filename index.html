@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="friendly-tech">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Beginner’s Guide to A/B Testing (Non-Tech)</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="A friendly, clean, modern beginner's guide to A/B testing for non-technical folks.">
+
+  <!-- For PNG export (still used on calculators page) -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shared header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">A/B</div>
+        <div class="brand-text">
+          <h1 class="site-title">Beginner’s Guide to A/B Testing</h1>
+          <p class="site-subtitle">For Non-Tech People</p>
+        </div>
+      </div>
+
+    <nav class="main-nav" aria-label="Primary">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="guide.html">Step-by-step Guide</a>
+  <a href="calculators.html">Calculators</a>
+</nav>
+
+
+      <div class="header-actions">
+        <label class="theme-switch">
+          <span class="theme-label" id="themeLabel">Theme:</span>
+          <select aria-labelledby="themeLabel" id="themeSelect">
+            <option value="friendly-tech" selected>Light</option>
+            <option value="friendly-dark">Dark</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO / INTRO remains basically the same -->
+    <section class="hero container" aria-labelledby="heroHeading">
+      <div class="hero-main card">
+        <p class="eyebrow">Before you launch</p>
+<h2>Pre-launch checklist</h2>
+        <p class="lead">
+          A simple guide and calculators for marketers and PMs who just need to
+          know what to test, how long to run it, and when to trust the results.
+        </p>
+
+        <ul class="hero-meta">
+          <li>✅ For web, email, and product experiments</li>
+          <li>📊 Frequentist stats with plain-language explanations</li>
+          <li>🧠 Designed for non-technical teammates</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Your original three intro cards (What is A/B, When to use, What makes a good test) -->
+
+    <section class="container bg-muted" aria-labelledby="basicsHeading">
+      <div class="section-header">
+        <h2 id="basicsHeading">A/B testing basics</h2>
+        <p>Use this page as your mental model; then jump into the calculators when you’re ready to run numbers.</p>
+      </div>
+
+      <div class="card-grid three">
+        <article class="card">
+          <h3>What is A/B testing?</h3>
+          <p>
+            You split your audience into (at least) two groups: one sees the current
+            experience (A), the other sees a new version (B). You measure which drives
+            your key metric better.
+          </p>
+          <ul class="steps">
+            <li>A = control (today’s version)</li>
+            <li>B = variant (your idea)</li>
+            <li>Compare on one main metric</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>When is A/B testing useful?</h3>
+          <ul class="steps">
+            <li>When you can <strong>measure a clear outcome</strong> (e.g., sign-ups, clicks, purchases).</li>
+            <li>When you have <strong>enough traffic</strong> to reach a decision.</li>
+            <li>When the change is <strong>important enough</strong> to justify waiting for data.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>What makes a good test?</h3>
+          <ul class="steps">
+            <li><strong>Define success:</strong> e.g., “increase checkout completion.”</li>
+            <li><strong>Form a hypothesis:</strong> “Shorter form will raise completion.”</li>
+            <li><strong>Change one big thing:</strong> keep versions focused.</li>
+            <li><strong>Decide test length:</strong> don’t end early because of a blip.</li>
+            <li><strong>Keep traffic fair:</strong> random split, consistent targeting.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- You can keep your Do’s/Don’ts, Glossary, Checklist here if you like.
+         Or later move them into dedicated pages. For now, I’ll keep them
+         as in your original file so nothing is “lost”. -->
+
+    <!-- Do's and Don'ts -->
+    <section class="container bg-accent" id="dosDonts" aria-labelledby="dosHeading">
+      <div class="section-header">
+        <h2 id="dosHeading">Do’s & Don’ts</h2>
+        <p>Common pitfalls non-technical teams run into when running experiments.</p>
+      </div>
+
+      <div class="card-grid two">
+        <article class="card">
+         <h3>✅ Do…</h3>
+          <ul class="steps">
+            <li>Write a one-sentence hypothesis before you change anything.</li>
+            <li>Pick <strong>one primary metric</strong> per test.</li>
+            <li>Plan sample size and expected duration ahead of time.</li>
+            <li>Check for sample ratio mismatch (SRM) before trusting results.</li>
+          </ul>
+        </article>
+        <article class="card">
+         <h3>🚫 Don’t…</h3>
+          <ul class="steps">
+            <li>Peek at results every hour and stop the moment they look good.</li>
+            <li>Keep changing your primary metric after you’ve started.</li>
+            <li>Mix radically different audiences into the same test.</li>
+            <li>Ignore tracking issues or uneven traffic splits.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Glossary -->
+  <section class="container bg-accent" id="glossary" aria-labelledby="glossaryHeading"></section>
+      <div class="section-header">
+        <h2 id="glossaryHeading">Glossary (plain language)</h2>
+        <p>Tap to expand any term.</p>
+      </div>
+
+      <div class="glossary-grid" role="tablist">
+        <!-- You can keep your existing glossary <details> items here -->
+        <details class="card">
+          <summary>Conversion rate</summary>
+          <p>The percentage of people who did what you wanted (e.g., signed up, clicked, purchased) out of everyone who saw the experience.</p>
+        </details>
+        <details class="card">
+          <summary>Lift</summary>
+          <p>How much better (or worse) B is vs A. Usually shown as a percentage difference.</p>
+        </details>
+        <details class="card">
+          <summary>Significance</summary>
+          <p>How confident you can be that the difference isn’t just random noise in the data.</p>
+        </details>
+        <!-- add the rest of your existing glossary entries here -->
+      </div>
+    </section>
+
+    <!-- Checklist -->
+      <section class="container bg-accent" id="checklist" aria-labelledby="checklistHeading">
+
+      <div class="section-header">
+        <h2 id="checklistHeading">Pre-launch checklist</h2>
+        <p>Run through this quickly before you hit “Start” on your experiment.</p>
+      </div>
+      <div class="card">
+        <ul class="steps">
+          <li>✅ Hypothesis written down.</li>
+          <li>✅ Primary metric chosen.</li>
+          <li>✅ Sample size & approximate duration estimated.</li>
+          <li>✅ Tracking checked and events firing for both variants.</li>
+          <li>✅ Targeting & split configured (e.g., 50/50).</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small">
+        Built for non-technical marketers and PMs who want to run better experiments.
+      </p>
+    </div>
+  </footer>
+
+  <script src="utils.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
+</body>
+</html>
+</body>
+</html>

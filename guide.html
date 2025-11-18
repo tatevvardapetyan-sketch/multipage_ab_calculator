@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="friendly-tech">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A/B Testing Step-by-Step Guide</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Plain-language, step-by-step A/B testing guide for non-technical teams.">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shared header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">A/B</div>
+        <div class="brand-text">
+          <h1 class="site-title">Beginner’s Guide to A/B Testing</h1>
+          <p class="site-subtitle">For Non-Tech People</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="guide.html" aria-current="page">Step-by-step Guide</a>
+        <a href="calculators.html">Calculators</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="theme-switch">
+          <span class="theme-label" id="themeLabelGuide">Theme:</span>
+          <select aria-labelledby="themeLabelGuide" id="themeSelect">
+            <option value="friendly-tech" selected>Light</option>
+            <option value="friendly-dark">Dark</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero" aria-labelledby="guideHeading">
+      <div class="card">
+        <h2 id="guideHeading">Step-by-step A/B testing guide</h2>
+        <p class="lead">
+          Follow these steps whenever you plan a new experiment. You can literally
+          copy-paste the prompts into your brief, doc, or ticket.
+        </p>
+      </div>
+    </section>
+
+    <section class="container">
+      <ol class="steps-list">
+        <li class="card">
+          <h3>1. Define the problem</h3>
+          <p>
+            Describe what’s not working in plain language. Focus on the customer behavior,
+            not the solution yet.
+          </p>
+          <p class="muted small">
+            <strong>Copy-paste prompt:</strong><br>
+            “The problem we see is that on <code>[page / flow]</code>, only <code>[X%]</code>
+            of people <code>[do Y]</code>.”
+          </p>
+        </li>
+
+        <li class="card">
+          <h3>2. Turn it into a hypothesis</h3>
+          <p>
+            Explain what you’ll change, what you expect to happen, and why you think it helps.
+          </p>
+          <p class="muted small">
+            <strong>Template:</strong><br>
+            “If we <code>[change X]</code>, more visitors will <code>[do Y]</code>,
+            because <code>[reason based on user insight]</code>.”
+          </p>
+        </li>
+
+        <li class="card">
+          <h3>3. Choose one primary metric</h3>
+          <p>
+            Pick one main success metric. Everything else is “nice to know”. This keeps the
+            test interpretable.
+          </p>
+          <p class="muted small">
+            <strong>Examples:</strong> signup rate, add-to-cart rate, email click-through,
+            onboarding completion.
+          </p>
+        </li>
+
+        <li class="card">
+          <h3>4. Estimate sample size & duration</h3>
+          <p>
+            Use the <a href="calculators.html">sample size calculator</a> to estimate how
+            many people you need per variant and how long the test roughly takes.
+          </p>
+          <p class="muted small">
+            <strong>Copy-paste prompt:</strong><br>
+            “Baseline conversion is <code>[X%]</code>. We want to detect at least a
+            <code>[Y%]</code> relative lift with <code>[confidence]</code> and
+            <code>[power]</code>.”
+          </p>
+        </li>
+
+        <li class="card">
+          <h3>5. Set up tracking & QA</h3>
+          <p>
+            Make sure events fire correctly for both variants and that traffic splits look
+            right in your analytics tool before you start trusting data.
+          </p>
+          <ul class="steps small">
+            <li>Events firing for A and B.</li>
+            <li>Variant assignment looks roughly 50/50 (or your planned split).</li>
+            <li>No obvious bugs or visual glitches.</li>
+          </ul>
+        </li>
+
+        <li class="card">
+          <h3>6. Run the test & watch for SRM</h3>
+          <p>
+            While the test is running, don’t make changes to the experience. Keep an eye on
+            sample ratio mismatch (SRM) in the calculator.
+          </p>
+          <p class="muted small">
+            If SRM lights up, your traffic split is suspicious (e.g., tracking bug, mis-configured
+            targeting). Fix that before you draw conclusions.
+          </p>
+        </li>
+
+        <li class="card">
+          <h3>7. Read & communicate the results</h3>
+          <p>
+            Once you have enough data, use the quick lift calculator to check significance
+            and then summarize the outcome to your team.
+          </p>
+          <p class="muted small">
+            <strong>Slack / email summary template:</strong><br>
+            “We ran an A/B test on <code>[page]</code> from <code>[dates]</code> with
+            <code>[N]</code> users. Variant B showed a <code>[X%]</code> lift in
+            <code>[primary metric]</code> vs A. This result <code>[is / is not]</code>
+            statistically significant at <code>[Y%]</code> confidence. Next step:
+            <code>[ship B / rerun / iterate]</code>.”
+          </p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="muted small">
+        Ready for numbers? Head to the <a href="calculators.html">calculators</a>.
+      </p>
+    </div>
+  </footer>
+
+  <script src="utils.js" defer></script>
+<script src="main.js" defer></script>
+</body>
+</html>
+</body>
+</html>

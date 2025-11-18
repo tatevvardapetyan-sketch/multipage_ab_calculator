@@ -1,0 +1,149 @@
+.btn {
+  display: inline-block;
+  padding: .7rem 1rem;
+  border-radius: .8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .04s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease;
+  border: 1px solid transparent;
+  max-width: 100%;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(76, 120, 255, 0.25);
+}
+html[data-theme="minimal-product"] .btn-primary {
+  box-shadow: 0 8px 18px rgba(63, 61, 86, 0.25);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border-color: rgba(0,0,0,0.1);
+}
+/* Dark-mode border clarity for ghost buttons */
+html[data-theme="friendly-dark"] .btn-ghost,
+html.theme-dark .btn-ghost {
+  border-color: rgba(255,255,255,0.18);
+}
+
+/* --- Top navigation as pill buttons --- */
+
+.main-nav {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Make the nav links look like pill buttons */
+.main-nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  background: rgba(248, 250, 252, 0.9);
+  color: inherit;
+  transition:
+    background 0.15s ease,
+    transform 0.1s ease,
+    box-shadow 0.15s ease;
+}
+
+.main-nav a:hover {
+  background: #ffffff;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+  transform: translateY(-1px);
+}
+
+/* “Active” / current page style */
+.main-nav a[aria-current="page"],
+.main-nav a.active {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4);
+}
+
+/* --- Global spacing between cards --- */
+
+/* Every card should have vertical breathing room */
+.card {
+  margin-top: 1.5rem;
+}
+
+/* But the first card in a container should NOT have extra space above it */
+.container > .card:first-child,
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section-header h2 {
+  margin-bottom: 0.3rem;
+}
+
+.section-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* In grids of cards, space them without stacking extra margins */
+.card-grid .card {
+  margin-top: 0;
+}
+
+.card + .card {
+  margin-top: 1.5rem;
+}
+/* === A/B Comparison Card (in Hero) === */
+
+.hero-ab-inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.ab-pill {
+  background: var(--primary-soft);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  padding: 1rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.ab-vs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  color: var(--muted);
+  font-size: 1.1rem;
+  padding: 0.5rem 0;
+}
+
+.pill-label {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.pill-text {
+  font-size: 0.9rem;
+  margin: 0;
+  color: var(--muted);
+}
